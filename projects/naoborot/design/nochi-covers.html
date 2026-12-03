@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Мои ночи — обложки v3</title>
+<style>
+  body{margin:0;background:#0a0f18;font:14px/1.5 system-ui,sans-serif;color:#8b93a3;padding:40px}
+  .row{display:flex;gap:48px;flex-wrap:wrap}
+  .fig{margin:0}
+  .fig figcaption{margin-top:10px;font-size:13px;letter-spacing:.04em}
+  .card{display:block;width:620px;height:874px;border-radius:3px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+</style>
+</head>
+<body>
+<div class="row">
+
+<!-- D · Месяц-центр (композиция референса 2) -->
+<figure class="fig">
+  <svg id="cov-d" class="card" viewBox="0 0 1240 1748" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1240" height="1748" fill="#0E1A2B"/>
+    <g fill="none" stroke="#C9A35F" stroke-width="2.2" stroke-linecap="round">
+      <path d="M 560 700 A 92 92 0 1 0 560 890 A 118 118 0 0 1 560 700 Z"/>
+      <g stroke-width="2.0" fill="#C9A35F" stroke="none">
+        <circle cx="680" cy="640" r="2.2"/>
+        <circle cx="760" cy="742" r="2.4"/>
+        <circle cx="672" cy="880" r="2.0"/>
+        <circle cx="470" cy="628" r="2.0"/>
+        <circle cx="452" cy="842" r="2.2"/>
+        <circle cx="580" cy="952" r="1.8"/>
+        <circle cx="836" cy="800" r="1.8"/>
+      </g>
+      <g stroke-width="2.0">
+        <path d="M 732 590 l 0 -14 M 732 590 l 0 14 M 732 590 l -14 0 M 732 590 l 14 0" transform="rotate(20 732 590)"/>
+        <path d="M 512 930 l 0 -12 M 512 930 l 0 12 M 512 930 l -12 0 M 512 930 l 12 0" transform="rotate(-14 512 930)"/>
+      </g>
+    </g>
+  </svg>
+  <figcaption>D · Месяц-центр</figcaption>
+</figure>
+
+<!-- E · Чистая тёмная (как слайд 1) -->
+<figure class="fig">
+  <svg id="cov-e" class="card" viewBox="0 0 1240 1748" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1240" height="1748" fill="#0E1A2B"/>
+  </svg>
+  <figcaption>E · Чистая тёмная</figcaption>
+</figure>
+
+<!-- C2 · Дверь: сдвиг влево внизу, тонко, белые контуры -->
+<figure class="fig">
+  <svg id="cov-f" class="card" viewBox="0 0 1240 1748" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1240" height="1748" fill="#0E1A2B"/>
+    <g fill="none" stroke="#F3F0E9" stroke-width="1.8" stroke-linecap="round">
+      <!-- рама: левее центра, низ уходит под обрез -->
+      <rect x="320" y="800" width="340" height="948"/>
+      <!-- полотно: сдвинуто влево, справа — щель света -->
+      <rect x="352" y="840" width="256" height="908"/>
+      <!-- свет: вертикаль в щели -->
+      <line x1="634" y1="840" x2="634" y2="1748"/>
+      <!-- ручка -->
+      <circle cx="576" cy="1220" r="3.4"/>
+    </g>
+  </svg>
+  <figcaption>C2 · Дверь (влево-вниз, белые контуры)</figcaption>
+</figure>
+
+</div>
+</body>
+</html>

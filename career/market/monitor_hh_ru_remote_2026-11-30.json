@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "count": 10,
+  "vacancies": [
+    {
+      "title": "Преподаватель китайского языка",
+      "company": "Cheesecake",
+      "salary": "",
+      "location": "Улан-Удэ",
+      "url": "https://adsrv.hh.ru/click?b=2257992&amp;place=35&amp;meta=vR_5x2MVEgRVk2uVYpu99C59ApfqcISjAzl_eTqxa7zn3xskvV8SvLBpqHjC8Ek-Is2p0oa7s2ZCPhL45zVnPt6E5YE2Mi-k6mtZHk96VI4BQPkVuTe1A4CTRTwuoQx580cW-otAndkd7gwaL8dZz_akK6NnNQ-v71nJdYPhWt-2LExNSxPaJv4cV9DcMFx0NUeIlzpGuNtHG6QC7kQR--5hsyRg5fIggfrUQ7VwzrwmHmRFvbh6hOGjpzHhfna6i3jACQFD1sYGTR5KwcyTMPWhy717haPkYCMeZTR4S6YSnlN_BZTZpAFUM3aoidtWWxS_3ID1Bp8_D8auf3P4HZm7iQXMcI8Fy2easjP2ULkAkUFzEgVEPRPWyn8OCoQ719JVRDbK6BybnmvD2WL6-wsdb9eq6HYx2OSCJVRpBBOO03cjghonRDgEVzDXAsxO63ypfS9TUFfiRf0Ns8KWkbpOHLV99jKnbHUb_0lg9rfqUkaDl-DjQiLSfE5Is8oeaSYdnB_3qk1mPphUo-qR6MbrTc3y3Rt6vivBWeIEU1fVuNCJwowV46h7FtPjtpq1VmNXItzmCJ3bIAPs5Ec-V5f7pXNzPS0kd-g3X5Lkln_Hjwm71x7IYBQQgA3LGJ4YpA2deuRy_QFEgKMw1kVTYwhj6czlsTeSC4ZIiOeG0El7cLwGYDKFFQMiHSyqBuMnE64uFSKR_B_BG-D0dSsZsxcU4buRNsAe7Ry8xSk7h6JqskYWNoDcB2F3hMWwns_SEXGSYzUOuJEZseCZ6KQ6fG23kJ4twrWzjRQvx9uuDX-sugWLPRTa889ZabTUbngD&amp;clickType=link_to_vacancy&amp;j=1"
+    },
+    {
+      "title": "Преподаватель химии (онлайн, 5–11 классы)",
+      "company": "Cheesecake",
+      "salary": "",
+      "location": "Москва",
+      "url": "https://hh.ru/vacancy/139413065?query=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Менеджер онлайн-продаж (EdTech)",
+      "company": "ООО Паззл Инглиш Технолоджиз",
+      "salary": "",
+      "location": "Санкт-Петербург",
+      "url": "https://hh.ru/vacancy/139189650?query=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Преподаватель русского языка в онлайн школу",
+      "company": "Школа Адамант",
+      "salary": "",
+      "location": "Барнаул",
+      "url": "https://hh.ru/vacancy/139959380?query=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Преподаватель по физике в онлайн школу",
+      "company": "Skyeng",
+      "salary": "",
+      "location": "Москва",
+      "url": "https://hh.ru/vacancy/139083181?query=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Преподаватель по физике в онлайн школу",
+      "company": "Skyeng",
+      "salary": "",
+      "location": "Санкт-Петербург",
+      "url": "https://hh.ru/vacancy/139083182?query=%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Менеджер по обучению и развитию персонала",
+      "company": "ООО Константа",
+      "salary": "",
+      "location": "Москва, р-н Тверской",
+      "url": "https://hh.ru/vacancy/139778310?query=T%26D+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Преподаватель UserGate",
+      "company": "ООО МЦДО ПрофСтандарт",
+      "salary": "",
+      "location": "Омск, р-н Центральный",
+      "url": "https://hh.ru/vacancy/139960813?query=T%26D+%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Project Marketing Manager / Продюсер запусков (EdTech / Инфобизнес, рынок США)",
+      "company": "Команда Леонида Тальписа",
+      "salary": "",
+      "location": "Москва",
+      "url": "https://hh.ru/vacancy/139588205?query=%D0%BF%D1%80%D0%BE%D0%B4%D1%8E%D1%81%D0%B5%D1%80+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9&amp;hhtmFrom=vacancy_search_list"
+    },
+    {
+      "title": "Методист образовательных программ (продюсер факультетов)",
+      "company": "Компьютерная академия TOP (Компьютерная Академия ТОП)",
+      "salary": "",
+      "location": "Санкт-Петербург",
+      "url": "https://hh.ru/vacancy/139575917?query=%D0%BF%D1%80%D0%BE%D0%B4%D1%8E%D1%81%D0%B5%D1%80+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9&amp;hhtmFrom=vacancy_search_list"
+    }
+  ]
+}

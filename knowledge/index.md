@@ -19,6 +19,7 @@
 - [Промпт «Продвинутый поиск идей» (модель OMS)](ai/ideation-oms-prompt.md)
 - [Вайб-кодинг: полезный сигнал (12.11.2026)](ai/vibecoding-channel-signal-2026-11-12.md)
 - [Склад: полезный сигнал (16.11.2026)](ai/sklad-channel-signal-2026-11-16.md)
+- [Агентная экономика и B2A — рабочий конспект](ai/agentic-economy-b2a.md)
 
 ## career/ — Карьера, вакансии, LinkedIn
 
@@ -39,6 +40,10 @@
 - [Аутентичный бренд](design/authentic-brand-insights.md)
 - [Идентичность канала](design/channel-identity.md)
 - [Позиционирование продукта (09.2026)](design/product-positioning-2026-09.md)
+- [Контур вкуса: протокол, корпус, оси](design/taste-corpus-protocol.md)
+- [Насмотренность: разбор статьи Нетологии](design/visual-observation-netology.md)
+- [Метод «Как найти свой визуальный язык» (Visual Sells)](design/visual-language-method.md)
+- [Карта мировых брендинговых агентств (12 студий)](design/branding-agencies-map.md)
 
 ## pptx/ — Работа с презентациями
 
@@ -69,6 +74,8 @@
 - [Эталон урока](course/lesson-etalon.md)
 - [Performance consulting и дизайн программ](course/performance-consulting-and-program-design.md)
 - [Воркбук онбординга: инсайты](course/workbook-onboarding-insights.md)
+- [Учебный маршрут: вкус + агенты (3 месяца)](course/learning-route-taste-agents.md)
+- [База курсов Москва/онлайн 2026 (CSV)](course/courses-moscow-2026.csv)
 
 ## insights/ — Инсайты и разборы
 
@@ -84,6 +91,7 @@
 
 ## process/ — Процессы, циклы, принципы
 
+- [Правила ИИ-дивиденда: барьер → эффект → владелец](process/ai-dividend-rules.md)
 - [Уроки процессов](process/process-lessons.md)
 - [Прерыватель циклов](process/loop-circuit-breaker.md)
 - [Журнал циклов](process/loop-ledger.md)
@@ -116,9 +124,12 @@
 - [Чек-листы АОК](projects/aok-checklists.md)
 - [AOS Analyzer: verification card](projects/aos-verification-card.md)
 - [AOS M3: инсайты](projects/aos-m3-insights.md)
+- [АОС: рейтинг «вклад в поток» (М1–М4)](projects/aos-rating-vklad-v-potok.md)
+- [АОС: итоговый рейтинг на 100 баллов](projects/aos-100-ball-rating.md)
 - [АОС П+ (Профессионал+): процесс обработки — SOP](projects/aos-processing-sop.md)
 - [Stack L&D×AI: правила](projects/stack-ld-ai-rules.md)
 - [Контекст коммерческой программы «L&D без суеты»](projects/commercial-ld-bez-suety-context.md)
 - [Аудит Бустера методиста (02.10.2026)](projects/methodist-booster-audit-2026-10.md)
 - [Статус портала](projects/portal-status.md)
 - [Алхимия: инсайты](projects/alchemy-insights.md)
+- [Наоборот: визуальный язык v1 и решения по «Мои ночи»](../projects/naoborot/design/visual-language.md)

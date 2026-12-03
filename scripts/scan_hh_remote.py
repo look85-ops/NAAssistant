@@ -88,7 +88,7 @@ out = {
     "vacancies": vac_list,
 }
 
-outpath = r"C:\Users\marcenuk\Desktop\Новый проект\career\market\monitor_hh_ru_remote_2026-10-02.json"
+outpath = rf"C:\Users\marcenuk\Desktop\Новый проект\career\market\monitor_hh_ru_remote_{datetime.now().strftime('%Y-%m-%d')}.json"
 import os
 os.makedirs(os.path.dirname(outpath), exist_ok=True)
 with open(outpath, "w", encoding="utf-8") as f:

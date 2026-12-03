@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Мои ночи — дуга: градиент протянут через колоду</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&display=swap');
+  body{margin:0;background:#08080a;font:14px/1.5 system-ui,sans-serif;color:#8b8f99;padding:44px}
+  h1{font:600 15px/1.4 'Century Gothic',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6d727d;margin:0 0 6px}
+  p.lead{margin:0 0 34px;color:#6d727d;font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(3,340px);gap:34px}
+  .fig{margin:0}
+  .fig figcaption{margin-top:10px;font-size:12px;letter-spacing:.06em}
+  .fig b{color:#c9ccd4;font-weight:600}
+
+  .card{display:block;width:340px;height:478px;position:relative;display:flex;flex-direction:column;
+        padding:34px 32px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5);
+        background:radial-gradient(120% 90% at 20% 10%, #14161d 0%, #0b0c10 55%, #07080b 100%)}
+  .grain{position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:screen}
+  .scratch{position:absolute;inset:0;pointer-events:none}
+
+  .meta{font:600 10px/1 'Century Gothic','CenturyGothic',AppleGothic,sans-serif;letter-spacing:.22em;
+        color:rgba(243,240,233,.5);text-transform:uppercase}
+  .hero{margin:44px 0 0;font-family:'Unbounded','Arial Black',sans-serif;font-weight:700;
+        font-size:52px;line-height:1;letter-spacing:.01em}
+  .hero span{-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  .c1 .hero{filter:drop-shadow(0 0 16px rgba(224,120,80,.3))}
+  .c1 .hero span{background:linear-gradient(105deg,#e8a33d 0%,#e05a4b 60%,#d5689c 100%)}
+  .c2 .hero{filter:drop-shadow(0 0 16px rgba(180,90,180,.3))}
+  .c2 .hero span{background:linear-gradient(105deg,#e05a4b 0%,#d5689c 45%,#8f6bd8 100%)}
+  .c3 .hero{filter:drop-shadow(0 0 16px rgba(110,80,255,.32))}
+  .c3 .hero span{background:linear-gradient(105deg,#7a5cff 0%,#35d0c0 45%,#f0509e 100%)}
+  .c4 .hero{filter:drop-shadow(0 0 16px rgba(60,110,220,.3))}
+  .c4 .hero span{background:linear-gradient(105deg,#5b48d8 0%,#2f7fd0 50%,#35d0c0 100%)}
+  .c5 .hero{filter:drop-shadow(0 0 16px rgba(60,150,200,.28))}
+  .c5 .hero span{background:linear-gradient(105deg,#35d0c0 0%,#4a7fd8 50%,#9a6bd8 100%)}
+  .c6 .hero{filter:drop-shadow(0 0 16px rgba(200,100,140,.3))}
+  .c6 .hero span{background:linear-gradient(105deg,#9a6bd8 0%,#f0509e 50%,#e8a33d 100%)}
+  .act{margin-top:auto;font:500 14.5px/1.75 'Century Gothic','CenturyGothic',AppleGothic,sans-serif;
+       letter-spacing:.06em;color:rgba(243,240,233,.72);position:relative}
+  .stamp{margin-top:22px;padding-top:14px;border-top:1px solid rgba(243,240,233,.18);position:relative;
+         font:600 10px/1 'Century Gothic','CenturyGothic',AppleGothic,sans-serif;letter-spacing:.18em;
+         color:rgba(243,240,233,.55);text-transform:uppercase}
+  .stamp .blank{letter-spacing:.3em;color:rgba(243,240,233,.32)}
+
+  .c1 .hero{background:linear-gradient(105deg,#e8a33d 0%,#e05a4b 60%,#d5689c 100%);filter:drop-shadow(0 0 16px rgba(224,120,80,.3))}
+  .c2 .hero{background:linear-gradient(105deg,#e05a4b 0%,#d5689c 45%,#8f6bd8 100%);filter:drop-shadow(0 0 16px rgba(180,90,180,.3))}
+  .c3 .hero{background:linear-gradient(105deg,#7a5cff 0%,#35d0c0 45%,#f0509e 100%);filter:drop-shadow(0 0 16px rgba(110,80,255,.32))}
+  .c4 .hero{background:linear-gradient(105deg,#5b48d8 0%,#2f7fd0 50%,#35d0c0 100%);filter:drop-shadow(0 0 16px rgba(60,110,220,.3))}
+  .c5 .hero{background:linear-gradient(105deg,#35d0c0 0%,#4a7fd8 50%,#9a6bd8 100%);filter:drop-shadow(0 0 16px rgba(60,150,200,.28))}
+  .c6 .hero{background:linear-gradient(105deg,#9a6bd8 0%,#f0509e 50%,#e8a33d 100%);filter:drop-shadow(0 0 16px rgba(200,100,140,.3))}
+</style>
+</head>
+<body>
+<h1>Мои ночи — дуга колоды</h1>
+<p class="lead">Градиент протянут по времени ночи: вечер тёплый → полночь в фиолет → «час волка» кислотный → предрассвет остывает → рассвет замыкает кольцо. Текст действия — в стилистике меты: Century Gothic, приглушённый, с разрядкой.</p>
+<div class="grid">
+
+<figure class="fig"><div class="card c1">
+  <svg class="grain" width="100%" height="100%"><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g1)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 01</div><div class="hero"><span>22:41</span></div>
+  <div class="act">Запиши на диктофон 30 секунд ночной тишины твоей квартиры. Никогда не слушай эту запись.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 01 · 22:41 — закат.</b> Янтарь → коралл</figcaption></figure>
+
+<figure class="fig"><div class="card c2">
+  <svg class="grain" width="100%" height="100%"><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g2)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 05</div><div class="hero"><span>00:00</span></div>
+  <div class="act">Оденься так, будто выходишь в свет. Никуда не ходи.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 05 · 00:00 — полночь.</b> Коралл → фиолет</figcaption></figure>
+
+<figure class="fig"><div class="card c3">
+  <svg class="grain" width="100%" height="100%"><filter id="g3"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g3)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 02</div><div class="hero"><span>02:14</span></div>
+  <div class="act">Подойди к зеркалу и посмотри себе в глаза, так долго как сможешь.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 02 · 02:14 — кислота.</b> Фиолет → бирюза</figcaption></figure>
+
+<figure class="fig"><div class="card c4">
+  <svg class="grain" width="100%" height="100%"><filter id="g4"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g4)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 07</div><div class="hero"><span>03:33</span></div>
+  <div class="act">Завари чай. Не пей. Нарисуй им натюрморт на кухонном столе. Теперь здесь выставка.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 07 · 03:33 — час волка.</b> Глубокий фиолет → циан</figcaption></figure>
+
+<figure class="fig"><div class="card c5">
+  <svg class="grain" width="100%" height="100%"><filter id="g5"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g5)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 10</div><div class="hero"><span>04:50</span></div>
+  <div class="act">Возьми монету, загадай несбыточное и брось в окно.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 10 · 04:50 — предрассвет.</b> Циан → сирень</figcaption></figure>
+
+<figure class="fig"><div class="card c6">
+  <svg class="grain" width="100%" height="100%"><filter id="g6"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g6)"/></svg>
+  <svg class="scratch" width="100%" height="100%"><path d="M 30 80 L 44 420" stroke="#3a3d46" stroke-width="1" opacity=".22"/><path d="M 300 40 L 310 330" stroke="#3a3d46" stroke-width="1" opacity=".15"/></svg>
+  <div class="meta">ночь № 11</div><div class="hero"><span>06:12</span></div>
+  <div class="act">Прочитай вслух стихотворение, которое помнишь наизусть.</div>
+  <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+</div><figcaption><b>№ 11 · 06:12 — рассвет.</b> Сирень → золото, кольцо замкнулось</figcaption></figure>
+
+</div>
+</body>
+</html>

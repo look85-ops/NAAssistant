@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Мои ночи — реф-концепция: свет на чёрном</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&display=swap');
+  body{margin:0;background:#08080a;font:14px/1.5 system-ui,sans-serif;color:#8b8f99;padding:40px}
+  .row{display:flex;gap:48px;flex-wrap:wrap}
+  .fig{margin:0}
+  .fig figcaption{margin-top:10px;font-size:13px}
+  .card{display:block;width:620px;height:874px;position:relative;display:flex;flex-direction:column;
+        padding:52px 50px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+
+  /* зерно и царапины */
+  .grain{position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:screen}
+  .scratch{position:absolute;pointer-events:none;opacity:.5}
+
+  .meta{font:600 12px/1 'Century Gothic','CenturyGothic',AppleGothic,sans-serif;letter-spacing:.22em;
+        color:rgba(243,240,233,.55);text-transform:uppercase}
+  .hero{margin:64px 0 0;font-family:'Unbounded','Arial Black',sans-serif;font-weight:700;
+        font-size:96px;line-height:1;letter-spacing:.01em}
+  .warm .hero{background:linear-gradient(105deg,#e8a33d 0%,#e05a4b 45%,#d5689c 80%,#8f6bd8 100%);
+        -webkit-background-clip:text;background-clip:text;color:transparent;
+        filter:drop-shadow(0 0 22px rgba(224,120,80,.35))}
+  .acid .hero{background:linear-gradient(105deg,#7a5cff 0%,#35d0c0 40%,#f0509e 75%,#f2e34c 100%);
+        -webkit-background-clip:text;background-clip:text;color:transparent;
+        filter:drop-shadow(0 0 24px rgba(110,80,255,.4))}
+  .act{margin-top:auto;font:300 29px/1.36 Constantia,Georgia,serif;color:#F3F0E9;position:relative}
+  .stamp{margin-top:30px;padding-top:16px;border-top:1px solid rgba(243,240,233,.2);position:relative;
+         font:600 12px/1 'Century Gothic','CenturyGothic',AppleGothic,sans-serif;letter-spacing:.18em;
+         color:rgba(243,240,233,.6);text-transform:uppercase}
+  .stamp .blank{letter-spacing:.3em;color:rgba(243,240,233,.35)}
+
+  .card{background:radial-gradient(120% 90% at 20% 10%, #14161d 0%, #0b0c10 55%, #07080b 100%)}
+</style>
+</head>
+<body>
+<div class="row">
+
+<figure class="fig">
+  <div class="card warm">
+    <svg class="grain" width="100%" height="100%"><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g1)"/></svg>
+    <svg class="scratch" width="100%" height="874"><path d="M 40 120 L 60 640" stroke="#3a3d46" stroke-width="1" opacity=".25"/><path d="M 560 60 L 575 500" stroke="#3a3d46" stroke-width="1" opacity=".18"/><path d="M 90 820 L 540 790" stroke="#3a3d46" stroke-width="1" opacity=".12"/></svg>
+    <div class="meta">ночь № 01</div>
+    <div class="hero">02:14</div>
+    <div class="act">Запиши на диктофон 30 секунд ночной тишины твоей квартиры. Никогда не слушай эту запись.</div>
+    <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+  </div>
+  <figcaption>Тёплый неон — ближе бренду</figcaption>
+</figure>
+
+<figure class="fig">
+  <div class="card acid">
+    <svg class="grain" width="100%" height="100%"><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#g2)"/></svg>
+    <svg class="scratch" width="100%" height="874"><path d="M 40 120 L 60 640" stroke="#3a3d46" stroke-width="1" opacity=".25"/><path d="M 560 60 L 575 500" stroke="#3a3d46" stroke-width="1" opacity=".18"/><path d="M 90 820 L 540 790" stroke="#3a3d46" stroke-width="1" opacity=".12"/></svg>
+    <div class="meta">ночь № 01</div>
+    <div class="hero">02:14</div>
+    <div class="act">Запиши на диктофон 30 секунд ночной тишины твоей квартиры. Никогда не слушай эту запись.</div>
+    <div class="stamp">поставь время: <span class="blank">__ : __</span></div>
+  </div>
+  <figcaption>Кислотный неон — смело, как в рефах</figcaption>
+</figure>
+
+</div>
+</body>
+</html>

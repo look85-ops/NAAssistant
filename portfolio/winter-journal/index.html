@@ -3,34 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Зимний журнал | 17 поводов собраться вместе</title>
-  <meta name="description" content="Зимний журнал команды ЦПО: 17 совместных действий с 14 по 30 декабря.">
-  <meta property="og:title" content="Зимний журнал — 17 поводов собраться вместе">
-  <meta property="og:description" content="Тёплый декабрьский календарь для коллег.">
+  <title>Зимний журнал | почта команды ЦПО</title>
+  <meta name="description" content="Зимний журнал команды ЦПО: 14–25 декабря, по конверту на рабочий день.">
+  <meta property="og:title" content="Зимний журнал — почта команды ЦПО">
+  <meta property="og:description" content="12 конвертов с совместными заданиями. 14–25 декабря.">
   <meta property="og:type" content="website">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Oranienbaum&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;600&display=swap');
 
     :root {
-      --night: #182d2a;
-      --pine: #234b43;
-      --cranberry: #b43d4d;
-      --coral: #ed7565;
-      --sun: #f6c85f;
-      --cream: #fff7e9;
-      --ink: #193a35;
-      --muted: #55706a;
-      --line: rgba(25, 58, 53, .17);
-      --shadow: 0 18px 45px rgba(12, 38, 34, .2);
+      --bg: #1c352c;
+      --bg-deep: #142822;
+      --paper: #f4e8d2;
+      --paper-warm: #f8f0dd;
+      --paper-shade: #e4d3b6;
+      --ink: #33261c;
+      --ink-soft: #6d5947;
+      --red: #b23a2c;
+      --red-deep: #8f2b21;
+      --gold: #d3a144;
+      --green: #3f644d;
+      --shadow: 0 14px 30px rgba(8, 20, 16, .28);
     }
 
     * { box-sizing: border-box; }
-    html { background: var(--night); scroll-behavior: smooth; }
+    html { background: var(--bg-deep); scroll-behavior: smooth; }
     body {
       margin: 0;
-      color: var(--ink);
-      background: var(--cream);
-      font: 16px/1.55 Commissioner, system-ui, sans-serif;
+      color: var(--paper);
+      background: var(--bg);
+      font: 16px/1.6 "PT Serif", Georgia, serif;
       -webkit-font-smoothing: antialiased;
     }
     body::before {
@@ -38,128 +40,283 @@
       position: fixed;
       inset: 0;
       pointer-events: none;
-      opacity: .18;
-      background-image: radial-gradient(rgba(255,255,255,.75) 1px, transparent 1px);
-      background-size: 18px 18px;
-      mix-blend-mode: soft-light;
+      z-index: 0;
+      opacity: .5;
+      background-image:
+        radial-gradient(rgba(255, 240, 210, .05) 1px, transparent 1px),
+        radial-gradient(rgba(0, 0, 0, .18) 1px, transparent 1px);
+      background-size: 20px 20px, 23px 23px;
+      background-position: 0 0, 9px 11px;
     }
-    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .wrap { position: relative; z-index: 1; width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
 
+    .page-bg {
+      position: fixed;
+      inset: -14px;
+      z-index: 0;
+      background:
+        linear-gradient(180deg, rgba(14, 32, 26, .30), rgba(16, 34, 28, .80) 52%, rgba(18, 36, 30, .96)),
+        url('hero.jpeg') center 40% / cover no-repeat;
+      filter: blur(3px) brightness(.9) saturate(1.05);
+      transform: scale(1.02);
+    }
     .hero {
       position: relative;
+      padding: 52px 0 64px;
       overflow: hidden;
-      min-height: 560px;
-      padding: 42px 0 72px;
-      color: var(--cream);
-      background: var(--night);
-      isolation: isolate;
     }
     .hero::after {
-      content: "✦  ❄  ✦  ❄  ✦";
+      content: "";
       position: absolute;
-      right: -20px;
-      bottom: 10px;
-      color: rgba(246, 200, 95, .45);
-      font-size: clamp(42px, 9vw, 120px);
-      letter-spacing: .15em;
-      transform: rotate(-8deg);
-      z-index: -1;
+      left: 0; right: 0; bottom: 0;
+      height: 5px;
+      background: repeating-linear-gradient(90deg, var(--gold) 0 14px, transparent 14px 24px);
+      opacity: .5;
     }
-    .topline { display: flex; justify-content: space-between; align-items: center; color: #b9d2c8; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-    .mark { color: var(--sun); font-weight: 800; letter-spacing: .08em; }
-    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: end; margin-top: 86px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 56px; align-items: end; margin-top: 70px; }
     h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 690px; margin-bottom: 24px; font-size: clamp(48px, 8vw, 104px); line-height: .94; letter-spacing: -.065em; text-wrap: balance; }
-    h1 em { color: var(--sun); font: 600 clamp(48px, 8vw, 104px)/.94 Fraunces, Georgia, serif; letter-spacing: -.04em; }
-    .intro { max-width: 540px; margin-bottom: 0; color: #d5e3d9; font-size: 18px; }
-    .hero-note { justify-self: end; max-width: 270px; padding: 22px; color: var(--ink); background: var(--sun); transform: rotate(3deg); box-shadow: 10px 10px 0 rgba(180, 61, 77, .6); }
-    .hero-note strong { display: block; margin-bottom: 7px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
-    .hero-note p { margin: 0; font-family: Fraunces, Georgia, serif; font-size: 21px; line-height: 1.25; }
+    h1 {
+      max-width: 720px;
+      margin-bottom: 22px;
+      font-family: Oranienbaum, "PT Serif", Georgia, serif;
+      font-size: clamp(46px, 7.2vw, 92px);
+      font-weight: 400;
+      line-height: .96;
+      letter-spacing: -.015em;
+      color: var(--paper-warm);
+      text-wrap: balance;
+    }
+    h1 em { color: var(--gold); font-style: normal; }
+    .intro { max-width: 500px; margin-bottom: 0; color: #ddd3bd; font-size: 17.5px; }
+    .hero-note {
+      justify-self: end;
+      width: min(300px, 100%);
+      padding: 24px 24px 26px;
+      color: var(--ink);
+      background: var(--paper);
+      box-shadow: 8px 8px 0 rgba(178, 58, 44, .55);
+      transform: rotate(2.5deg);
+    }
+    .hero-note strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--red);
+      font-size: 11px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .hero-note p { margin: 0; font-size: 17px; line-height: 1.45; }
+    .hero-note span { display: block; margin-top: 12px; font-family: Caveat, cursive; font-size: 20px; color: var(--ink-soft); }
 
-    main { padding: 78px 0 110px; }
-    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 30px; }
-    h2 { margin-bottom: 0; font-size: clamp(28px, 4vw, 48px); line-height: 1; letter-spacing: -.05em; }
-    .section-head p { max-width: 370px; margin-bottom: 0; color: var(--muted); font-size: 14px; }
-    .calendar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-    .day {
+    main { padding: 66px 0 96px; }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; margin-bottom: 34px; }
+    h2 {
+      margin-bottom: 0;
+      color: var(--paper-warm);
+      font-family: Oranienbaum, Georgia, serif;
+      font-size: clamp(29px, 4vw, 44px);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: .01em;
+    }
+    .section-head p { max-width: 340px; margin-bottom: 0; color: #bfb297; font-size: 13.5px; }
+
+    .calendar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .envelope {
       position: relative;
-      min-height: 180px;
-      padding: 19px;
+      display: block;
+      min-height: 215px;
+      padding: 0;
       border: 0;
       color: var(--ink);
-      background: #fffdf8;
+      background: var(--paper);
       text-align: left;
       cursor: pointer;
-      box-shadow: 0 2px 0 var(--line);
-      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+      box-shadow: 0 1px 0 rgba(255, 255, 255, .35) inset, 0 3px 0 var(--paper-shade), var(--shadow);
+      transition: transform 200ms cubic-bezier(.22, 1, .36, 1), box-shadow 200ms cubic-bezier(.22, 1, .36, 1);
+      overflow: hidden;
     }
-    .day:nth-child(3n) { background: #f9d9c4; }
-    .day:nth-child(4n) { background: #dce8c9; }
-    .day:nth-child(5n) { background: #f7e2a4; }
-    .day:nth-child(5n) { grid-column: span 2; }
-    .day:nth-child(7n) { background: var(--coral); color: #fffaf0; }
-    .day:hover:not(:disabled), .day:focus-visible:not(:disabled) { transform: translateY(-7px) rotate(-1deg); box-shadow: var(--shadow); outline: none; }
-    .day:focus-visible { outline: 3px solid var(--cranberry); outline-offset: 4px; }
-    .day:disabled { cursor: not-allowed; filter: saturate(.45); opacity: .72; }
-    .day-number { display: block; margin-bottom: 24px; font: 600 42px/.8 Fraunces, Georgia, serif; }
-    .day-label { display: block; max-width: 110px; font-size: 14px; font-weight: 700; line-height: 1.15; }
-    .day-icon {
-      position: absolute;
-      right: 16px;
-      bottom: 12px;
-      color: rgba(25, 58, 53, .22);
-      font-size: 58px;
-      line-height: 1;
-      transform: rotate(-8deg);
-      transition: transform 180ms ease, color 180ms ease;
+    .envelope:nth-child(4n) { background: var(--paper-warm); }
+    .envelope:nth-child(5n) { background: #efe0c6; }
+    .envelope:hover:not(:disabled), .envelope:focus-visible:not(:disabled) {
+      transform: translateY(-8px) rotate(-.6deg);
+      box-shadow: 0 3px 0 var(--paper-shade), 0 26px 46px rgba(6, 18, 14, .38);
     }
-    .day:nth-child(7n) .day-icon { color: rgba(255, 250, 240, .42); }
-    .day:hover:not(:disabled) .day-icon, .day:focus-visible:not(:disabled) .day-icon { color: rgba(25, 58, 53, .34); transform: rotate(5deg) scale(1.08); }
-    .day:nth-child(7n):hover:not(:disabled) .day-icon, .day:nth-child(7n):focus-visible:not(:disabled) .day-icon { color: rgba(255, 250, 240, .68); }
-    .lock { position: absolute; right: 15px; bottom: 13px; font-size: 13px; opacity: .65; }
+    .envelope:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .envelope:disabled { cursor: not-allowed; filter: saturate(.55) brightness(.92); }
 
-    dialog { width: min(560px, calc(100% - 32px)); padding: 0; color: var(--ink); border: 0; background: transparent; box-shadow: var(--shadow); }
-    dialog::backdrop { background: rgba(16, 37, 34, .7); backdrop-filter: blur(4px); }
-    .modal { position: relative; padding: 36px; background: var(--cream); }
-    .modal::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 12px; background: var(--cranberry); }
-    .modal-icon { font-size: 42px; }
-    .modal h2 { margin: 12px 0 12px; font-size: 34px; }
-    .modal p { max-width: 52ch; margin-bottom: 22px; }
-    .tip { padding: 15px 18px; background: #f7e2a4; font-size: 14px; }
-    .close { float: right; border: 0; color: var(--ink); background: transparent; font-size: 28px; line-height: 1; cursor: pointer; }
-    footer { padding: 26px 0 40px; color: #b9d2c8; background: var(--night); font-size: 13px; }
-    footer .wrap { display: flex; justify-content: space-between; gap: 20px; }
+    .flap {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 62px;
+      background: linear-gradient(180deg, rgba(0, 0, 0, .10), rgba(0, 0, 0, 0));
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-bottom: 1px solid rgba(51, 38, 28, .22);
+      opacity: .85;
+    }
+    .envelope.is-open .flap { clip-path: polygon(0 0, 100% 0, 50% 34%); }
+    .envelope.is-weekend .flap { background: linear-gradient(180deg, rgba(63, 100, 77, .16), rgba(0, 0, 0, 0)); }
+
+    .stamp {
+      position: absolute;
+      top: 14px; right: 14px;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      width: 58px; height: 58px;
+      color: var(--red-deep);
+      background: var(--paper-warm);
+      border: 1.5px dashed rgba(178, 58, 44, .6);
+      box-shadow: 2px 2px 0 rgba(51, 38, 28, .12);
+      transform: rotate(3deg);
+      font-size: 28px;
+      line-height: 1;
+    }
+    .envelope:disabled .stamp { color: var(--ink-soft); border-color: rgba(51, 38, 28, .3); }
+
+    .postmark {
+      position: absolute;
+      top: 22px; left: 16px;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      width: 66px; height: 46px;
+      border: 1.5px solid rgba(178, 58, 44, .45);
+      border-radius: 6px;
+      color: var(--red);
+      font-size: 8.5px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      line-height: 1.25;
+      text-align: center;
+      transform: rotate(-4deg);
+      opacity: .8;
+      padding: 3px;
+    }
+    .envelope.is-weekend .postmark { border-color: rgba(63, 100, 77, .55); color: var(--green); }
+
+    .day-number {
+      position: absolute;
+      left: 18px; bottom: 34px;
+      z-index: 2;
+      font-family: Oranienbaum, Georgia, serif;
+      font-size: 62px;
+      line-height: .8;
+      letter-spacing: -.02em;
+      color: var(--ink);
+    }
+    .day-name {
+      position: absolute;
+      left: 18px; bottom: 14px;
+      z-index: 2;
+      max-width: calc(100% - 36px);
+      color: var(--ink-soft);
+      font-size: 10.5px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .lock {
+      position: absolute;
+      right: 16px; bottom: 14px;
+      z-index: 2;
+      color: var(--ink-soft);
+      font-family: Caveat, cursive;
+      font-size: 19px;
+      transform: rotate(-2deg);
+    }
+    .envelope.is-weekend .day-name { color: var(--green); }
+
+    dialog { width: min(540px, calc(100% - 32px)); padding: 0; border: 0; background: transparent; box-shadow: var(--shadow); }
+    dialog::backdrop { background: rgba(10, 24, 20, .72); backdrop-filter: blur(3px); }
+    .letter {
+      position: relative;
+      padding: 42px 38px 40px;
+      color: var(--ink);
+      background:
+        repeating-linear-gradient(180deg, transparent 0 31px, rgba(109, 89, 71, .13) 31px 32px),
+        var(--paper-warm);
+      box-shadow: 0 2px 0 rgba(255, 255, 255, .4) inset;
+    }
+    .letter::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 10px;
+      background: repeating-linear-gradient(90deg, var(--red) 0 18px, var(--paper-warm) 18px 26px, var(--gold) 26px 44px, var(--paper-warm) 44px 52px);
+    }
+    .letter-icon { font-size: 38px; line-height: 1; }
+    .letter h2 {
+      margin: 14px 0 14px;
+      color: var(--ink);
+      font-size: 30px;
+    }
+    .letter p { margin-bottom: 20px; font-size: 16.5px; }
+    .letter-tip { margin-bottom: 0; padding-top: 14px; border-top: 1px dashed rgba(51, 38, 28, .3); color: var(--ink-soft); font-size: 14px; font-style: italic; }
+    .close {
+      position: absolute;
+      top: 18px; right: 18px;
+      z-index: 3;
+      border: 0;
+      color: var(--red);
+      background: transparent;
+      font: 400 30px/1 Oranienbaum, Georgia, serif;
+      cursor: pointer;
+    }
+    .close:hover { color: var(--red-deep); }
+    .close:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+
+    footer {
+      padding: 26px 0 40px;
+      color: #a99d85;
+      font-size: 12.5px;
+      letter-spacing: .03em;
+    }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     footer p { margin: 0; }
-    @media (max-width: 760px) {
-      .wrap { width: min(100% - 28px, 560px); }
-      .hero { min-height: auto; padding: 26px 0 52px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 34px; margin-top: 64px; }
-      .hero-note { justify-self: start; max-width: 230px; }
-      .topline span:last-child { display: none; }
-      main { padding: 52px 0 76px; }
+    footer .sign { font-family: Caveat, cursive; font-size: 19px; color: var(--gold); letter-spacing: 0; }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; margin-top: 58px; }
+      .hero-note { justify-self: start; transform: rotate(-1.5deg); }
+      .calendar { grid-template-columns: repeat(2, 1fr); }
+      .day-number { font-size: 50px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 28px); }
+      .hero { padding: 30px 0 48px; }
+      main { padding: 44px 0 70px; }
       .section-head { display: block; }
-      .section-head p { margin-top: 12px; }
-      .calendar { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-      .day, .day:nth-child(5n) { grid-column: span 1; min-height: 138px; padding: 15px; }
-      .day:nth-child(3n) { transform: none; }
-      .day-number { margin-bottom: 22px; font-size: 36px; }
-      .day-icon { right: 12px; bottom: 10px; font-size: 48px; }
+      .section-head p { margin-top: 10px; }
+      .calendar { gap: 12px; }
+      .envelope { min-height: 172px; }
+      .stamp { width: 46px; height: 46px; font-size: 22px; top: 10px; right: 10px; }
+      .postmark { width: 52px; height: 38px; font-size: 7px; top: 16px; left: 10px; }
+      .day-number { left: 12px; bottom: 30px; font-size: 42px; }
+      .day-name { left: 12px; bottom: 11px; font-size: 9px; }
+      .lock { right: 10px; bottom: 11px; font-size: 16px; }
+      .flap { height: 46px; }
+      .letter { padding: 34px 22px 26px; }
       footer .wrap { display: block; }
       footer p + p { margin-top: 8px; }
     }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
   </style>
 </head>
 <body>
+  <div class="page-bg" aria-hidden="true"></div>
   <header class="hero">
     <div class="wrap">
-      <div class="topline"><span class="mark">Зимний журнал</span><span>14—30 декабря · выпуск 2026</span></div>
       <div class="hero-grid">
         <div>
-          <h1>17 маленьких<br><em>поводов</em><br>быть вместе</h1>
-          <p class="intro">Открывайте по одному окошку в день. Внутри — только совместные действия, которые команда ЦПО создаёт и проживает вместе.</p>
+          <h1>Новогодняя почта<br><em>команды ЦПО</em></h1>
+          <p class="intro">В каждом конверте — маленькое общее дело. Открываем по одному с 14 по 25 декабря.</p>
         </div>
-        <aside class="hero-note"><strong>Редакционная заметка</strong><p>Праздник начинается не 31 декабря. Иногда ему достаточно мандарина и пяти свободных минут.</p></aside>
+        <aside class="hero-note">
+          <strong>Письмо от редакции</strong>
+          <p>Новогодняя сказка, которую мы пишем сами. Каждый ответ станет ее страницей.</p>
+        </aside>
       </div>
     </div>
   </header>
@@ -167,24 +324,29 @@
   <main>
     <div class="wrap">
       <div class="section-head">
-        <h2>Открываем вместе</h2>
-        <p id="status">Сегодняшнее окошко уже ждёт. Прошлые можно открывать снова.</p>
+        <h2>Конверты декабря</h2>
+        <p id="status">Новое письмо приходит в 6:00</p>
       </div>
-      <section class="calendar" aria-label="Окошки адвент-календаря" id="calendar"></section>
+      <section class="calendar" aria-label="Конверты зимнего журнала" id="calendar"></section>
     </div>
   </main>
 
   <dialog id="surprise">
-    <article class="modal">
+    <article class="letter">
       <button class="close" type="button" aria-label="Закрыть">×</button>
-      <div class="modal-icon" id="modal-icon"></div>
+      <div class="letter-icon" id="modal-icon"></div>
       <h2 id="modal-title"></h2>
       <p id="modal-text"></p>
-      <div class="tip" id="modal-tip"></div>
+      <p class="letter-tip" id="modal-tip"></p>
     </article>
   </dialog>
 
-  <footer><div class="wrap"><p>Собрано с теплом для команды ЦПО.</p><p>✦ Хорошего декабря</p></div></footer>
+  <footer>
+    <div class="wrap">
+      <p>Собрано с теплом для команды ЦПО.</p>
+      <p class="sign">Хорошего декабря ✦</p>
+    </div>
+  </footer>
 
   <script>
     const surprises = [
@@ -193,33 +355,36 @@
       ['Киноафиша ЦПО', '🎬', 'Каждый предлагает фильм или мультфильм для зимнего вечера. Из ответов собираем общую киноафишу.', 'К названию добавляем одну фразу: почему стоит посмотреть.'],
       ['Рецепты команды', '🍲', 'Каждый делится простым новогодним блюдом или напитком. Собираем рецепты в одну праздничную подборку.', 'Подойдут рецепты без сложных ингредиентов и многочасовой подготовки.'],
       ['Мем дня', '😂', 'Каждый присылает мем, картинку или шутку, которая описывает конец года. Выбираем командный мем декабря.', 'Объяснительная записка не требуется.'],
-      ['Стихи и строчки', '📖', 'Каждый предлагает стихотворение или одну строчку, которая создаёт зимнее настроение. Собираем общую страницу цитат.', 'Подойдут классика, современная поэзия и собственные находки.'],
-      ['Вопрос о детстве', '❔', 'Отвечаем в общем чате: какой запах мгновенно переносит вас в детство?', 'Из ответов можно собрать карту зимних воспоминаний команды.'],
-      ['Тёплые сообщения', '💬', 'Каждый пишет в чат короткое спасибо или тёплое сообщение одному из коллег.', 'Можно адресовать его человеку или всей команде.'],
+      ['Выходной', '🛋️', 'Отличный повод прислать в чат ответы на задания недели, если не успели. Плейлист, киноафиша и рецепты всё ещё ждут.', ''],
+      ['Выходной', '🎄', 'Ещё не поздно догнать: расскажите, какой фильм или рецепт вы уже попробовали. Завтра — новый конверт.', ''],
       ['Зарядка от коллег', '🧘', 'Каждый предлагает одно простое упражнение, а затем мы делаем все упражнения вместе.', 'Подойдёт движение, которое можно выполнить прямо в кабинете за минуту.'],
+      ['Стихи и строчки', '📖', 'Каждый предлагает стихотворение или одну строчку, которая создаёт зимнее настроение. Собираем общую страницу цитат.', 'Подойдут классика, современная поэзия и собственные находки.'],
       ['Полезные находки', '🔗', 'Каждый рекомендует сервис, приложение, канал, подкаст или сайт. Собираем общий список находок.', 'Добавляем одну фразу: чем эта находка хороша.'],
-      ['Зимние традиции', '🕯️', 'Каждый делится семейной или личной новогодней традицией, которую хочется сохранить.', 'Собираем традиции в общий список команды.'],
-      ['Места для прогулки', '🌟', 'Каждый рекомендует место для зимней прогулки, кофе или посиделок: парк, улицу, каток, кофейню или книжный.', 'Добавляем настроение: когда туда лучше идти.'],
       ['Книги и аудиоспектакли', '📚', 'Каждый рекомендует книгу, рассказ или аудиоспектакль для декабря. Собираем зимнюю полку ЦПО.', 'Можно добавить пометку: «подойдёт, если хочется…»'],
-      ['Слово нашей команды', '🔤', 'Каждый предлагает одно слово, которое хочется взять с собой в следующий год. Выбираем слово команды.', 'Это не цель и не KPI, а желаемое состояние.'],
-      ['Добрые прогнозы', '🔮', 'Придумываем друг для друга приятные и смешные прогнозы на ближайшие дни.', 'Например: идеальный мандарин, день без слова «срочно» или внезапный выходной.'],
-      ['Выводы года', '🪞', 'Каждый делится одной мыслью, которую этот год подарил. Собираем общую страницу выводов.', 'Это может быть совет, наблюдение или короткая честная фраза.'],
-      ['Журнал ЦПО', '🎄', 'Собираем все рекомендации, фотографии, снежинки, плейлист и выводы в общий цифровой или печатный журнал.', 'Финальный выпуск — подарок, который команда сделала сама.']
+      ['Журнал ЦПО', '🎄', 'Собираем всё, что накопилось в конвертах: плейлист, афишу, рецепты, стихи и находки. Финальный выпуск журнала — подарок, который команда сделала сама.', '']
     ];
     const calendar = document.querySelector('#calendar');
     const dialog = document.querySelector('#surprise');
     const today = new Date();
     const day = today.getMonth() === 11 ? today.getDate() : 0;
+
     surprises.forEach((item, index) => {
       const number = index + 14;
+      const weekend = number === 19 || number === 20;
       const unlockAt = new Date(today.getFullYear(), 11, number, 6, 0, 0, 0);
       const available = today >= unlockAt;
       const button = document.createElement('button');
-      button.className = 'day';
+      button.className = 'envelope' + (weekend ? ' is-weekend' : '') + (available ? ' is-open' : '');
       button.type = 'button';
       button.disabled = !available;
-      button.setAttribute('aria-label', available ? `Открыть окошко ${number} декабря` : `Окошко ${number} декабря откроется позже`);
-      button.innerHTML = `<span class="day-number">${String(number).padStart(2, '0')}</span><span class="day-icon">${item[1]}</span>${available ? '' : '<span class="lock">закрыто</span>'}`;
+      button.setAttribute('aria-label', available ? `Открыть конверт ${number} декабря` : `Конверт ${number} декабря откроется позже`);
+      button.innerHTML = `
+        <span class="flap"></span>
+        <span class="postmark">${weekend ? 'Выходной' : 'ЦПО · Декабрь'}</span>
+        <span class="stamp">${item[1]}</span>
+        <span class="day-number">${String(number).padStart(2, '0')}</span>
+        <span class="day-name">${weekend ? 'Отдыхаем' : 'Рабочий день'}</span>
+        ${available ? '' : '<span class="lock">запечатано</span>'}`;
       button.addEventListener('click', () => {
         document.querySelector('#modal-icon').textContent = item[1];
         document.querySelector('#modal-title').textContent = `${number} декабря · ${item[0]}`;
@@ -231,7 +396,7 @@
       });
       calendar.append(button);
     });
-    document.querySelector('#status').textContent = day >= 14 ? `Сегодня ${day} декабря. Открыто окошек: ${Math.min(Math.max(day - 13, 0), 17)}.` : 'Окошки начнут открываться 14 декабря с 06:00.';
+    document.querySelector('#status').textContent = day >= 14 ? `Сегодня ${day} декабря. Открыто конвертов: ${Math.min(Math.max(day - 13, 0), 12)}.` : 'Новое письмо приходит в 6:00';
     document.querySelector('.close').addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   </script>

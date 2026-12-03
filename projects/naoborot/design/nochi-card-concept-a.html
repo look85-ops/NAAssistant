@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Мои ночи — концепция A+B, карточка №1</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400&family=IBM+Plex+Mono:wght@300;400&family=JetBrains+Mono:wght@300;400&display=swap');
+  body{margin:0;background:#0a0f18;font:14px/1.5 system-ui,sans-serif;color:#8b93a3;padding:40px}
+  .row{display:flex;gap:48px;flex-wrap:wrap}
+  .fig{margin:0}
+  .fig figcaption{margin-top:10px;font-size:13px}
+  .card{display:block;width:620px;height:874px;background:#0E1A2B;box-shadow:0 12px 40px rgba(0,0,0,.45);
+        position:relative;display:flex;flex-direction:column;padding:56px 52px}
+  .meta{font:400 13px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;color:#C9D0D9;text-transform:uppercase}
+  .time{margin:56px 0 0;font:300 128px/1 'IBM Plex Mono',monospace;color:#C9A35F;letter-spacing:.02em}
+  .act{margin-top:auto;font:300 30px/1.34 Fraunces,Georgia,serif;color:#F3F0E9}
+  .stamp{margin-top:34px;padding-top:18px;border-top:1px solid rgba(243,240,233,.22);
+         font:400 13px/1 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#C9D0D9}
+  .stamp .blank{color:rgba(243,240,233,.45)}
+
+  /* дубль 2: Constantia + JetBrains Mono */
+  .card.c2 .act{font:300 30px/1.34 Constantia,Georgia,serif}
+  .card.c2 .time,.card.c2 .meta,.card.c2 .stamp{font-family:'JetBrains Mono',monospace}
+</style>
+</head>
+<body>
+<div class="row">
+
+<figure class="fig">
+  <div class="card">
+    <div class="meta">ночь № 01 · зал: голос</div>
+    <div class="time">02:14</div>
+    <div class="act">Запиши на диктофон 30 секунд ночной тишины твоей квартиры. Никогда не слушай эту запись.</div>
+    <div class="stamp">поставь время: <span class="blank">_____ : _____</span></div>
+  </div>
+  <figcaption>№1 · Fraunces + IBM Plex Mono</figcaption>
+</figure>
+
+<figure class="fig">
+  <div class="card c2">
+    <div class="meta">ночь № 01 · зал: голос</div>
+    <div class="time">02:14</div>
+    <div class="act">Запиши на диктофон 30 секунд ночной тишины твоей квартиры. Никогда не слушай эту запись.</div>
+    <div class="stamp">поставь время: <span class="blank">_____ : _____</span></div>
+  </div>
+  <figcaption>№2 · Constantia + JetBrains Mono</figcaption>
+</figure>
+
+</div>
+</body>
+</html>
