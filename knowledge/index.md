@@ -20,6 +20,7 @@
 - [Вайб-кодинг: полезный сигнал (12.11.2026)](ai/vibecoding-channel-signal-2026-11-12.md)
 - [Склад: полезный сигнал (16.11.2026)](ai/sklad-channel-signal-2026-11-16.md)
 - [Вайб-кодинг: полезный сигнал (08.12.2026)](ai/vibecoding-channel-signal-2026-12-08.md)
+- [LLM Wiki 2.0 — метод растущей базы знаний агента](ai/llm-wiki-method.md)
 - [Агентная экономика и B2A — рабочий конспект](ai/agentic-economy-b2a.md)
 
 ## career/ — Карьера, вакансии, LinkedIn
