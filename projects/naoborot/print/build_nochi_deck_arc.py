@@ -186,28 +186,33 @@ def add_text(slide, x, y, w, h, text, size, spc, hexv, alpha=100, center=False,
     return tb
 
 
-def build_front(slide, prs, num, time, text, stops):
+def build_front(slide, prs, num, time, stops):
     bg_grad(slide, prs)
-    add_text(slide, 11, 11, 83, 8, f"ночь № {num:02d}", 9, 2.4, INK, 50)
-    tb = slide.shapes.add_textbox(Mm(11), Mm(24), Mm(83), Mm(20))
+    add_text(slide, 11, 11, 60, 6, "МОИ НОЧИ", 9, 2.4, INK, 45)
+    k = (num - 1) / 49
+    y = 40 + (90 - 40) * k
+    tb = slide.shapes.add_textbox(Mm(26.5), Mm(y), Mm(83), Mm(32))
     tf = tb.text_frame
-    tf.word_wrap = True
+    tf.word_wrap = False
     tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
-    r = tf.paragraphs[0].add_run()
+    p = tf.paragraphs[0]
+    p.alignment = PP_ALIGN.RIGHT
+    r = p.add_run()
     r.text = time
-    r.font.size = Pt(40)
+    r.font.size = Pt(72)
     r.font.bold = True
     r.font.name = "Unbounded"
     run_grad(r, stops, stops[1][0])
-    add_text(slide, 11, 96, 83, 34, text, 9.5, 0.5, INK, 72, line_spacing=1.5)
-    grad_rect(slide, 11, 133, 83, 0.1, [(INK, 0), (INK, 100000)], alpha_pct=18)
-    add_text(slide, 11, 136, 83, 7, "ПОСТАВЬ ВРЕМЯ:  __ : __", 7.5, 1.8, INK, 55)
+    tb2 = add_text(slide, 11, 137, 83, 6, f"ночь № {num:02d}", 9, 2.4, INK, 50)
+    tb2.text_frame.paragraphs[0].alignment = PP_ALIGN.RIGHT
 
 
-def build_back(slide, prs, stops):
-    bg_solid(slide, prs, PAPER)
-    tb = add_text(slide, 8, 133.1, 89, 5.6, DOMAIN, 8, 1.5, DARK, center=True)
-    run_grad(tb.text_frame.paragraphs[0].runs[0], stops)
+def build_back(slide, prs, stops, text=""):
+    tint = lerp_hex(PAPER, stops[1][0], 0.12)
+    bg_solid(slide, prs, tint)
+    if text:
+        add_text(slide, 14, 58, 77, 34, text, 13, 0.5, DARK, center=True,
+                 line_spacing=1.45)
 
 
 def build_cover(slide, prs):
@@ -220,15 +225,16 @@ def build_cover(slide, prs):
 
 
 def build_intro(slide, prs, title, body, disclaimer=None):
-    bg_grad(slide, prs)
-    add_text(slide, 18, 14, 60, 8, title, 13, 0.8, INK, font="Unbounded", bold=True)
-    grad_rect(slide, 18, 23.5, 11, 0.3, WARM_START)
-    add_text(slide, 18, 30, 80.7, 82, body, 10, 0.3, INK, 78, line_spacing=1.5,
-             space_after=7)
+    """Калька А4: прозрачный фон, только текст и градиентные акценты, сплошные цвета."""
+    add_text(slide, 25, 25, 100, 8, "МОИ НОЧИ", 10, 3.0, "3E4E63")
+    add_text(slide, 25, 42, 160, 12, title, 20, 0.8, DARK, font="Unbounded", bold=True)
+    grad_rect(slide, 25, 60, 30, 0.5, WARM_START)
+    add_text(slide, 25, 72, 150, 180, body, 12.5, 0.3, "4E5E73", line_spacing=1.7,
+             space_after=10)
     if disclaimer:
-        add_text(slide, 8.7, 115.7, 92.4, 9.4, disclaimer, 7.5, 0.2, INK, 45,
-                 line_spacing=1.3)
-    add_text(slide, 18, 128, 69, 6, "МОИ НОЧИ", 9, 2.4, INK, 45)
+        add_text(slide, 25, 252, 160, 10, disclaimer, 8, 0.2, "6E7C8E", line_spacing=1.3)
+    tb = add_text(slide, 25, 272, 160, 7, DOMAIN, 9, 1.5, DARK, center=True)
+    run_grad(tb.text_frame.paragraphs[0].runs[0], WARM_START)
 
 
 def build(pptx_path: Path):
@@ -243,18 +249,28 @@ def build(pptx_path: Path):
 
     build_cover(prs.slides.add_slide(blank), prs)
     build_back(prs.slides.add_slide(blank), prs, WARM_START)
-    build_intro(prs.slides.add_slide(blank), prs, INTRO_WHAT[0], INTRO_WHAT[1], DISCLAIMER)
-    build_intro(prs.slides.add_slide(blank), prs, INTRO_MORE[0], INTRO_MORE[1])
 
     for card, time in zip(cards, TIMES):
         num, text = card["num"], card["text"].strip()
         stops = arc_colors(parse_time(time))
-        build_front(prs.slides.add_slide(blank), prs, num, time, text, stops)
-        build_back(prs.slides.add_slide(blank), prs, stops)
+        build_front(prs.slides.add_slide(blank), prs, num, time, stops)
+        build_back(prs.slides.add_slide(blank), prs, stops, text)
 
     prs.save(pptx_path)
     print(pptx_path, "слайдов:", len(prs.slides._sldIdLst))
 
 
+def build_intro_file(pptx_path: Path):
+    prs = Presentation()
+    prs.slide_width = Mm(210)
+    prs.slide_height = Mm(297)
+    blank = prs.slide_layouts[6]
+    build_intro(prs.slides.add_slide(blank), prs, INTRO_WHAT[0], INTRO_WHAT[1], DISCLAIMER)
+    build_intro(prs.slides.add_slide(blank), prs, INTRO_MORE[0], INTRO_MORE[1])
+    prs.save(pptx_path)
+    print(pptx_path)
+
+
 if __name__ == "__main__":
     build(PRINT / "Ночи_колода_А6_дуга.pptx")
+    build_intro_file(PRINT / "Ночи_интро_калька.pptx")

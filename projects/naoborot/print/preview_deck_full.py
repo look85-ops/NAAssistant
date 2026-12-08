@@ -1,4 +1,4 @@
-"""Превью полной колоды: ключевые слайды в один коллаж."""
+﻿"""Превью полной колоды: ключевые слайды в один коллаж."""
 import sys
 from pathlib import Path
 
@@ -9,7 +9,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
 doc = fitz.open(ROOT / "print" / "Ночи_колода_А6_дуга.pdf")
-pages = [1, 2, 3, 4, 5, 6, 41, 42, 103, 104]
+pages = [1, 2, 3, 4, 39, 40, 101, 102]
 imgs = []
 for i in pages:
     px = doc[i - 1].get_pixmap(dpi=60)

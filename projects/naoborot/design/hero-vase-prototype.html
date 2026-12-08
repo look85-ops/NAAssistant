@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Наоборот — прототип хиро: искусственный натюрморт</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;600&display=swap');
+  :root{--ink:#f4f0e8;--deep:#0e1a2b;--gold:#b98a3f;--display:"Fraunces",Georgia,serif;--sans:Inter,Arial,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:#08090d;font:15px/1.55 var(--sans)}
+  header{min-height:100svh;background:linear-gradient(180deg,#122238 0%,var(--deep) 55%,#05070c 100%);color:var(--ink);position:relative;overflow:hidden}
+  .wrap{width:min(1240px,calc(100% - 48px));margin:auto;position:relative}
+  nav{display:flex;justify-content:flex-end;padding:28px 0;gap:18px}
+  nav a{color:var(--ink);text-decoration:none;font-size:12px;opacity:.75}
+  nav a:hover{opacity:1}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:calc(100svh - 90px);padding:20px 0 90px;gap:20px}
+  .hero h1{margin:0 0 24px;font:600 clamp(64px,10vw,140px)/.85 var(--display);letter-spacing:-.02em}
+  .hero p{max-width:440px;color:rgba(244,240,232,.78);font-size:17px;margin:0}
+  .hero p+p{margin-top:10px}
+  .hero strong{color:var(--ink);font-weight:500}
+  .button{display:inline-flex;margin-top:26px;padding:14px 24px;background:var(--gold);color:#241a0e;border-radius:999px;text-decoration:none;font-weight:600}
+  .vase{position:relative;justify-self:end;width:min(46vw,520px)}
+  .vase svg{width:100%;height:auto;display:block}
+  .spin{transform-origin:250px 175px;animation:spin 80s linear infinite}
+  .breath{transform-origin:250px 180px;animation:breath 7s ease-in-out infinite}
+  @keyframes breath{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (max-width:860px){.hero{grid-template-columns:1fr}.vase{justify-self:center;width:min(80vw,420px)}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<nav><div><a href="collection.html">Коллекция</a><a href="custom.html" style="margin-left:18px">Сделаем наоборот</a></div></nav>
+<div class="hero">
+  <div>
+    <h1>Наоборот</h1>
+    <p><strong>Подарки-состояния.</strong></p>
+    <p>Мы собираем не просто вещи, а поводы остановиться, почувствовать и побыть вместе.</p>
+    <a class="button" href="#collection">Открыть коллекцию</a>
+  </div>
+  <div class="vase">
+    <svg viewBox="0 0 500 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="acid" x1="120" y1="60" x2="380" y2="260" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#7a5cff"/><stop offset=".5" stop-color="#35d0c0"/><stop offset="1" stop-color="#f0509e"/>
+        </linearGradient>
+        <linearGradient id="warm" x1="60" y1="330" x2="440" y2="330" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#e8a33d"/><stop offset=".6" stop-color="#e05a4b"/><stop offset="1" stop-color="#d5689c"/>
+        </linearGradient>
+        <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation="16"/>
+        </filter>
+      </defs>
+
+      <!-- один мягкий ореол за главным цветком -->
+      <circle cx="250" cy="180" r="85" fill="#2a9d8f" filter="url(#glow)" opacity=".16"/>
+
+      <!-- стебли: три, сходятся к горлу -->
+      <g stroke="#f4f0e8" stroke-width="1.3" opacity=".7">
+        <path d="M250 312 C 250 250, 250 210, 250 184"/>
+        <path d="M252 312 C 300 250, 336 200, 350 178"/>
+        <path d="M248 312 C 200 250, 140 150, 114 100"/>
+      </g>
+
+      <!-- главный цветок: сфера из меридианов -->
+      <g stroke="url(#acid)" stroke-width="1.2" class="breath">
+        <ellipse cx="250" cy="180" rx="9" ry="86"/>
+        <ellipse cx="250" cy="180" rx="45" ry="86"/>
+        <ellipse cx="250" cy="180" rx="64" ry="86"/>
+        <ellipse cx="250" cy="180" rx="78" ry="86"/>
+        <ellipse cx="250" cy="180" rx="87" ry="86"/>
+        <ellipse cx="250" cy="180" rx="90" ry="86"/>
+        <line x1="160" y1="180" x2="340" y2="180"/>
+        <line x1="184" y1="180" x2="316" y2="180"/>
+        <line x1="212" y1="180" x2="288" y2="180"/>
+        <line x1="233" y1="180" x2="267" y2="180"/>
+      </g>
+      <circle cx="250" cy="180" r="2.5" fill="#f4f0e8" opacity=".9"/>
+
+      <!-- бутон-спираль -->
+      <path d="M350 178 C 356 168 368 164 376 170 C 386 178 384 194 372 198 C 356 203 344 190 348 176 C 353 158 376 150 392 158 C 412 168 414 196 396 210 C 374 226 340 216 334 190"
+            stroke="url(#acid)" stroke-width="1.4"/>
+
+      <!-- тёплое кольцо: янтарная нить сада -->
+      <g stroke="url(#warm)">
+        <circle cx="114" cy="100" r="26" stroke-width="1.5"/>
+        <circle cx="114" cy="100" r="13" stroke-width="1"/>
+        <circle cx="114" cy="100" r="2.5" fill="#e8a33d" stroke="none"/>
+      </g>
+      <circle cx="390" cy="140" r="2.5" fill="#e8a33d"/>
+
+      <!-- ваза: тонкий контур -->
+      <g stroke="#f4f0e8" stroke-width="1.5" opacity=".9">
+        <path d="M234 314 L 234 334 C 198 348 168 370 168 412 C 168 480 206 520 250 520 C 294 520 332 480 332 412 C 332 370 302 348 266 334 L 266 314"/>
+        <line x1="228" y1="314" x2="272" y2="314"/>
+      </g>
+
+      <!-- стол и тень -->
+      <line x1="60" y1="522" x2="440" y2="522" stroke="#f4f0e8" stroke-width="1.2" opacity=".3"/>
+      <ellipse cx="250" cy="536" rx="110" ry="8" fill="#000" opacity=".35"/>
+    </svg>
+  </div>
+</div>
+</div>
+</header>
+</body>
+</html>
