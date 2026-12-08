@@ -25,6 +25,7 @@ https://lite.duckduckgo.com/lite/?q={query}&num=6
 | Инструмент недели | `best+productivity+tools+2026`, `new+developer+tools+2026` | `webfetch` к DEV.to, Product Hunt |
 | Проекты | `open+source+AOS+analytics`, `AI+safety+2026` | `webfetch` к HN, GitHub trending |
 | AI Безопасность / Регулирование | `AI+safety+regulation+2026`, `AI+international+treaty+2026`, `AI+pacing+agreement+2026` | `webfetch` к news sites, gov announcements |
+| Насмотренность | Не через DDG — прямые источники из `projects/naoborot/design/inspiration-base.md` (3–5 свежих рефов по рубрикам) | Пропуск блока, если неделя без сильных рефов |
 
 Используем 4-5 параллельных запросов за раз (максимум — DDG начинает капчить).
 
@@ -60,7 +61,7 @@ https://lite.duckduckgo.com/lite/?q={query}&num=6
 - Добавить строку в `logs/decisions.md` (ключевые инсайты выпуска)
 - Обновить F-003 в бэклоге (дата последнего выпуска)
 
-## Сетка блоков (8)
+## Сетка блоков (9)
 
 1. **L&D/EdTech** — новые инструменты, кейсы корпобучения, тренды рынка
 2. **AI приземлённый** — что реально применить, не хайп
@@ -70,6 +71,7 @@ https://lite.duckduckgo.com/lite/?q={query}&num=6
 6. **Инструмент недели** — 1 конкретный инструмент/приём
 7. **Проекты** — сигналы для Амальгаммы, AOS, Бустера, Pin
 8. **AI Безопасность / Регулирование** — международные соглашения, пейсинг, риск-отчёты
+9. **Насмотренность** — 3–5 рефов недели по базе `projects/naoborot/design/inspiration-base.md`, один глубокий разбор по протоколу taste-corpus; итоги дописываются в запись недели в `inspiration-base.md`
 
 ## Когда вызывать
 
