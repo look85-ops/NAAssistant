@@ -19,6 +19,7 @@
 - [Промпт «Продвинутый поиск идей» (модель OMS)](ai/ideation-oms-prompt.md)
 - [Вайб-кодинг: полезный сигнал (12.11.2026)](ai/vibecoding-channel-signal-2026-11-12.md)
 - [Склад: полезный сигнал (16.11.2026)](ai/sklad-channel-signal-2026-11-16.md)
+- [Вайб-кодинг: полезный сигнал (08.12.2026)](ai/vibecoding-channel-signal-2026-12-08.md)
 - [Агентная экономика и B2A — рабочий конспект](ai/agentic-economy-b2a.md)
 
 ## career/ — Карьера, вакансии, LinkedIn
@@ -133,3 +134,4 @@
 - [Статус портала](projects/portal-status.md)
 - [Алхимия: инсайты](projects/alchemy-insights.md)
 - [Наоборот: визуальный язык v1 и решения по «Мои ночи»](../projects/naoborot/design/visual-language.md)
+- [Наоборот: база насмотренности, недельный ритуал](../projects/naoborot/design/inspiration-base.md)
