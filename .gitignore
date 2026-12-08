@@ -41,6 +41,13 @@ Thumbs.db
 docs/course/materials/templates/**/*.docx
 docs/course/materials/templates/**/*.pptx
 
+# Heavy media drafts (kept locally, GitHub limit; audit 08.12.2026)
+Драфты проектов/**/*.mp4
+Драфты проектов/**/*.m4a
+Драфты проектов/**/*.mov
+Драфты проектов/**/*.mkv
+Драфты проектов/**/*.wav
+
 # Config template (example)
 .env.example
 
