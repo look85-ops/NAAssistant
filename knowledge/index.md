@@ -103,6 +103,7 @@
 - [Шаблон задачи](process/task-template.md)
 - [Шпаргалка: текущее содержание пути](process/track-maintenance-cheatsheet.md)
 - [Loop harness + валидация до PR (looper, no-mistakes)](process/loop-harness-quality.md)
+- [Очередь проверки фактов](process/verify-queue.md)
 - [Ритуал: GitHub Trending — 5 минут в неделю](process/github-trending-ritual.md)
 
 ## tools/ — Инструменты, GitHub, MCP
