@@ -141,3 +141,5 @@
 - [Алхимия: инсайты](projects/alchemy-insights.md)
 - [Наоборот: визуальный язык v1 и решения по «Мои ночи»](../projects/naoborot/design/visual-language.md)
 - [Наоборот: база насмотренности, недельный ритуал](../projects/naoborot/design/inspiration-base.md)
+- [Зимний журнал ЦПО: контекст проекта и деплой](../logs/handoffs/handoff-2026-12-11-winter-journal-deploy.md)
+
