@@ -1,5 +1,23 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "local-fast": {
+      "name": "Локальная модель (приватная)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8767/v1",
+        "apiKey": "local"
+      },
+      "models": {
+        "qwen3.5-2b": {
+          "modelID": "qwen3.5:2b",
+          "name": "Qwen 3.5 2B (на ноутбуке, ничего не уходит в сеть)",
+          "cost": { "input": 0, "output": 0, "cache_read": 0, "cache_write": 0 },
+          "limit": { "context": 16384, "output": 4096 }
+        }
+      }
+    }
+  },
   "mcp": {
     "playwright": {
       "type": "local",

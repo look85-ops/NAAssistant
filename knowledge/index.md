@@ -24,6 +24,7 @@
 - [AI Dev Live 2026 — выжимка превью 18 докладов](ai/ai-dev-live-2026-previews.md)
 - [Инъекция в память агента — правила](ai/agent-memory-injection.md)
 - [Агентная экономика и B2A — рабочий конспект](ai/agentic-economy-b2a.md)
+- [Локальная LLM: Ollama + opencode (прокси-мост, схема)](ai/local-llm-ollama-opencode.md)
 
 ## career/ — Карьера, вакансии, LinkedIn
 
@@ -108,6 +109,7 @@
 
 ## tools/ — Инструменты, GitHub, MCP
 
+- [Python и готовые скрипты на ноутбуке (py launcher, каталог scripts/)](tools/python-scripts-env.md)
 - [Gmail SMTP: настройка](tools/gmail-smtp-setup.md)
 - [Mineru — PDF/документы → Markdown (OCR)](tools/mineru.md)
 - [Транскрибация аудио/видео (Whisper)](tools/transcribe-setup.md)
