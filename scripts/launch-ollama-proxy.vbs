@@ -1,3 +1,3 @@
-' РЎРєСЂС‹С‚С‹Р№ Р·Р°РїСѓСЃРє РїСЂРѕРєСЃРё-РјРѕСЃС‚Р° РјРµР¶РґСѓ opencode Рё Ollama (Р±РµР· РѕРєРЅР° РєРѕРЅСЃРѕР»Рё).
-' Р’С‹Р·С‹РІР°РµС‚СЃСЏ Р·Р°РґР°С‡РµР№ РїР»Р°РЅРёСЂРѕРІС‰РёРєР° NMA-OllamaFastProxy РїСЂРё РІС…РѕРґРµ РІ Windows.
-CreateObject("Wscript.Shell").Run """C:\Program Files\nodejs\node.exe"" ""C:\Users\marcenuk\Desktop\РќРѕРІС‹Р№ РїСЂРѕРµРєС‚\scripts\ollama-fast-proxy.mjs""", 0, False
+' Скрытый запуск прокси-моста между opencode и Ollama (без окна консоли).
+' Вызывается задачей планировщика NMA-OllamaFastProxy при входе в Windows.
+CreateObject("Wscript.Shell").Run """C:\Program Files\nodejs\node.exe"" ""C:\Users\marcenuk\Desktop\Новый проект\scripts\ollama-fast-proxy.mjs""", 0, False

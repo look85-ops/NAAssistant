@@ -37,6 +37,8 @@
 
 ## Уроки (для будущих сессий)
 
+- **VBS + кириллица (11.12.2026, поймано после перезагрузки):** wscript.exe читает .vbs в ANSI (Windows-1251), а write-инструмент пишет UTF-8 — русский путь «Новый проект» превращается в мусор, Node не находит скрипт, автозапуск молча умирает (окно скрыто). Лечение: сохранять VBS в 1251 через `[IO.File]::WriteAllText($path, $content, [Text.Encoding]::GetEncoding(1251))`. Тот же жанр, что «COM + кириллица» в pptx-копилке.
 - Node: `Uint8Array.toString()` возвращает список байтов («123,34,...»), а не текст — декодировать через `new TextDecoder().decode(part, {stream: true})`.
 - Windows: `python` в PATH — заглушка Microsoft Store; проверять Python через `py` (см. knowledge/tools/python-scripts-env.md).
 - Kill node-процессов из shell-инструмента opencode роняет сам инструмент (3 краха: Stop-Process, taskkill, schtasks+taskkill). Перезапуск процессов — через новый экземпляр на другом порту или перезагрузку.
+- Установка задач планировщика (Register-ScheduledTask) без админ-прав — PermissionDenied; для текущего пользователя работать через папку Startup.
